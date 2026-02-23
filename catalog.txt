@@ -1,0 +1,17 @@
+1984:George Orwell:9780451524935:7
+Atomic Habits:James Clear:9780735211292:8
+Clean Architecture:Robert Martin:9780134494166:6
+Deep Work:Cal Newport:9781455586691:5
+Dune:Frank Herbert:9780441013593:5
+Effective Java:Joshua Bloch:9780134685991:4
+Head First Java:Kathy Sierra:9780596009205:3
+New Book:Ali:9781234567890:3
+New Book:Ali:9781234567890:3
+New Book:Ali:9781234567890:3
+New Book:Ali:9781234567890:3
+Start With Why:Simon Sinek:9781591846444:4
+The Alchemist:Paulo Coelho:9780061122415:6
+The Hobbit:J.R.R. Tolkien:9780547928227:4
+The Pragmatic Programmer:Andrew Hunt:9780201616224:3
+Think Like a Monk:Jay Shetty:9781982134488:2
+WrongLineWithoutEnoughFields
